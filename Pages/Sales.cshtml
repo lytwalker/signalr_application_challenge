@@ -1,0 +1,18 @@
+﻿@page
+@model signalr_application_challenge.Pages.SalesModel
+@{
+    ViewData["Title"] = "Sales page";
+}
+
+
+@section Notications {
+    <ul id="notifications">
+    </ul>
+}
+<div class="text-center">
+    <h1 class="display-4">Sales Page</h1>
+    <p>This page will display real-time sales data using SignalR.</p>
+    <hr />
+    <div>Sales Amount <input type="number" id="salesAmount" /> <input type="button" value="Send Amount" id="sendSales"/></div>
+    <hr />
+</div>
